@@ -1,0 +1,48 @@
+﻿[dotenv@17.2.3] injecting env (4) from .env -- tip: ÔÜÖ´©Å  enable debug logging with { debug: true }
+node : ÔØî Uncaught Exception: 
+PathError [TypeError]: Missing 
+parameter name at index 6: /api/*; 
+visit 
+https://git.new/pathToRegexpError 
+for info
+Au caractère Ligne:1 : 1
++ node server.js 2>&1 | Out-File 
+server_start.log -Encoding utf8
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSp 
+   ecified: (ÔØî Uncaught Ex...pEr  
+  ror for info:String) [], Remote   
+ Exception
+    + FullyQualifiedErrorId : Nativ 
+   eCommandError
+ 
+    at name (C:\ProjectFinal\backend
+\node_modules\path-to-regexp\dist\in
+dex.js:96:19)
+    at parse (C:\ProjectFinal\backen
+d\node_modules\path-to-regexp\dist\i
+ndex.js:113:68)
+    at pathToRegexp (C:\ProjectFinal
+\backend\node_modules\path-to-regexp
+\dist\index.js:267:58)
+    at Object.match (C:\ProjectFinal
+\backend\node_modules\path-to-regexp
+\dist\index.js:237:30)
+    at matcher (C:\ProjectFinal\back
+end\node_modules\router\lib\layer.js
+:86:23)
+    at new Layer (C:\ProjectFinal\ba
+ckend\node_modules\router\lib\layer.
+js:93:62)
+    at Function.use (C:\ProjectFinal
+\backend\node_modules\router\index.j
+s:398:19)
+    at Function.<anonymous> (C:\Proj
+ectFinal\backend\node_modules\expres
+s\lib\application.js:222:21)
+    at Array.forEach (<anonymous>)
+    at Function.use (C:\ProjectFinal
+\backend\node_modules\express\lib\ap
+plication.js:219:7) {
+  originalPath: '/api/*'
+}
